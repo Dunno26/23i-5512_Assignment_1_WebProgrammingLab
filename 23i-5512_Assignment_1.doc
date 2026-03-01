@@ -1,0 +1,410 @@
+Assignment 1 — CL3010 Web Engineering Sp2026
+Student: Faiq Javed Siddiqi
+
+--- All HTML and CSS source ---
+
+index.html
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Faiq Javed - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="media/placeholder_hero_img.png" alt="Faiq Javed">
+      <h1>Hi, I'm Faiq Javed Siddiqi</h1>
+      <p>A Financial Data Analyst turning complex data into insights.</p>
+    </section>
+  </main>
+</body>
+</html>
+
+profile.html
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <img src="media/placeholder_hero_img.png" alt="Profile photo">
+    <h2>About</h2>
+    <p>I build the financial engines that drive wealth creation. I turn messy data into clear dashboards and reports.</p>
+    <p>Education: BS FinTech</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/">profile</a> · GitHub: <a href="https://github.com/">repo</a></p>
+  </main>
+</body>
+</html>
+
+gallery.html
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Gallery</h1>
+    <div class="gallery">
+      <div class="gallery-item"><img src="media/placeholder_hero_img.png" alt="1"><p>Caption 1</p></div>
+      <div class="gallery-item"><img src="media/placeholder_hero_img.png" alt="2"><p>Caption 2</p></div>
+      <div class="gallery-item"><img src="media/placeholder_hero_img.png" alt="3"><p>Caption 3</p></div>
+      <div class="gallery-item"><img src="media/placeholder_hero_img.png" alt="4"><p>Caption 4</p></div>
+    </div>
+  </main>
+</body>
+</html>
+
+goals.html
+----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Goals</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Career Goals</h1>
+    <h2>Short-term</h2>
+    <ul>
+      <li>Improve dashboarding skills (Power BI).</li>
+      <li>Contribute to data projects.</li>
+    </ul>
+    <h2>Long-term</h2>
+    <ul>
+      <li>Lead a data analytics team.</li>
+      <li>Publish case studies.</li>
+    </ul>
+    <p>"Continuous learning and disciplined analysis drive measurable outcomes."</p>
+  </main>
+</body>
+</html>
+
+projects.html
+-------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projects</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Projects</h1>
+    <div class="project">
+      <h3>Project Alpha</h3>
+      <p>Data cleaning and dashboards. Tech: Python, Pandas.</p>
+      <a href="#">GitHub</a>
+    </div>
+    <div class="project">
+      <h3>Project Beta</h3>
+      <p>Forecasting model. Tech: R, SQL.</p>
+      <a href="#">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>
+
+skills.html
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Skills</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Technical Capabilities</h1>
+    <div class="skills">
+      <div class="skill">Excel
+        <div class="bar" style="background:linear-gradient(90deg,#ffd54f 95%, rgba(255,255,255,0) 0%); height:22px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);"></div>
+      </div>
+      <div class="skill">Python
+        <div class="bar" style="background:linear-gradient(90deg,#ffd54f 85%, rgba(255,255,255,0) 0%); height:22px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);"></div>
+      </div>
+      <div class="skill">SQL
+        <div class="bar" style="background:linear-gradient(90deg,#ffd54f 80%, rgba(255,255,255,0) 0%); height:22px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);"></div>
+      </div>
+      <div class="skill">C++
+        <div class="bar" style="background:linear-gradient(90deg,#ffd54f 60%, rgba(255,255,255,0) 0%); height:22px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);"></div>
+      </div>
+    </div>
+
+contact.html
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Contact</h1>
+    <form class="contact-form" action="mailto:placeholder@example.com" method="post">
+      <label>Name</label>
+      <input name="name" type="text">
+      <label>Email</label>
+      <input name="email" type="email">
+      <label>Message</label>
+      <textarea name="message" rows="5"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p>Email: placeholder@example.com</p>
+    <p>Phone: +92-000-0000000</p>
+  </main>
+</body>
+</html>
+
+styles.css
+----------
+/* Minimal CSS (formatted) */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #111;
+}
+
+header {
+  background: #333;
+  color: #fff;
+  padding: 8px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+main {
+  padding: 16px;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 20px;
+}
+
+hero img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+container {
+  max-width: 780px;
+  margin: 18px auto;
+}
+
+gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+gallery-item {
+  width: calc(50% - 8px);
+}
+
+gallery-item img {
+  width: 100%;
+  display: block;
+}
+
+project {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+skill {
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  /* ensure the label appears above the bar */
+  display: block;
+  color: #fff;
+}
+
+skills .bar {
+  /* subtle background that works on light and dark pages */
+  background: rgba(255,255,255,0.08);
+  height: 22px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 8px;
+  width: 100%;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+skills .fill {
+  /* bright fill to contrast on dark backgrounds */
+  background: linear-gradient(90deg,#ffd54f,#ffb300);
+  height: 100%;
+  display: block;
+  min-width: 6px; /* visible when width small */
+}
+
+/* Make bars explicitly visible in case default width is not applied */
+skills .bar { display: block; }
+skills .fill { display: inline-block; }
+skills { padding-bottom: 6px; }
+skill { display: block; }
+
+contact-form input,
+contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  nav ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  gallery-item {
+    width: 100%;
+  }
+}
+
+
+---
+
+Justification of layout choices (short):
+- Navigation: simple horizontal list for readability and easy linking between pages.
+- Grid / gallery: a flexible two-column layout using flexbox for easy responsiveness on small screens.
+- Projects: stacked cards for clarity and simple content replacement.
+- Skills: progress bars represented as filled backgrounds for easy visualization without JS.
+
+Notes:
+- Replace images in the `media/` folder with your real photos/screenshots before final submission.
+- If you want the Word file named with your roll number, provide your roll number and I will rename the file accordingly.
